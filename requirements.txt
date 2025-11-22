@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+chromadb
+sentence-transformers
+transformers
+torch
+pymupdf
+pytesseract
+Pillow
+numpy
+google-generativeai

@@ -1,0 +1,14 @@
+
+__pycache__/
+*.py[cod]
+venv/
+./venv/
+.env
+
+data/chroma_db/
+data/images/
+data/processed/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
